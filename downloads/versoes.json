@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.3-alpha",
+  "tag_name": "v1.9.3-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T23:33:03.293730+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.3-alpha.md",
+  "body": "### Alterado\n- **O Guardião de Geodo ganhou visual novo**, no estilo da referência do autor:\n  - Cavaleiro de pedra **baixo e largo**, com armadura de ametista escura e **frisos de ouro em espiral**.\n  - **Chifres de calcita** com ponta de cristal e um **olho de cristal** aceso no visor.\n  - **Núcleo de cristal** no peito e um geodo rachado nas costas, de onde saem cristais.\n  - No lugar de uma marreta: um **escudo-torre de geodo** no braço esquerdo e uma **manopla de cristal** no punho direito.\n  - A caixa de colisão mudou para 1,4 × 2,2 blocos.\n- **8 animações:** parado, andando (passos pesados alternados), soco, **pancada no chão**, **empurrão de escudo**, **defesa**, dano e morte (cai de joelhos e tomba para a frente, e o núcleo se apaga).\n- **IA nova:**\n  - Soca duas vezes e na terceira **empurra com o escudo**.\n  - A cada ~12 s dá uma **pancada no chão** que acerta em volta e joga para cima. Quem pula na hora escapa.\n  - **Defende com o escudo** ao levar flechas, ou às vezes ao apanhar de frente: por 2 s os tiros de frente não fazem nada e os golpes de frente perdem 80%. Pelos lados e por trás leva o dano inteiro.\n  - Não é empurrado.\n- Ovo de geração com as cores novas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.3-alpha.jar",
+    "size": 2809666,
+    "browser_download_url": "downloads/amethystguardian-1.9.3-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.2-alpha",
   "tag_name": "v1.9.2-alpha",
   "draft": false,
