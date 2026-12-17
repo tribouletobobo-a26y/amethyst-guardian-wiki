@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.7.2-alpha",
+  "tag_name": "v1.7.2-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T16:34:39.700056+00:00",
+  "html_url": "downloads/LEIA-ME-1.7.2-alpha.md",
+  "body": "### Corrigido\n- **\"Erros nos pacotes de dados\" ao criar ou abrir um mundo.** O Minecraft 26.3 mudou o formato dos arquivos de dados, e o mod foi atualizado:\n  - Conquistas *Santuário*, *Quebrador de Cristais*, *Laço de Cristal* e *Santuário do Geodo* no formato novo de condições.\n  - Todas as tabelas de saque (baús do santuário, drops do Colosso, blocos e recompensa do Grimório) no formato novo. Sem isso, as quantidades e a chance de 50% da Foice seriam ignoradas.\n- **Escudo de Ametista 3D** não aparecia na mão: o modelo misturava texturas de bloco e de item.\n### Para desenvolvedores\n- Novo script `tools/dados/converter_26_3.py`, que converte tabelas de saque para o formato do 26.3.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.7.2-alpha.jar",
+    "size": 2202778,
+    "browser_download_url": "downloads/amethystguardian-1.7.2-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.7.1-alpha",
   "tag_name": "v1.7.1-alpha",
   "draft": false,
