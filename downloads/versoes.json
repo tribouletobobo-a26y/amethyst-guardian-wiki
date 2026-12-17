@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.8.7-alpha",
+  "tag_name": "v1.8.7-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T21:17:43.534969+00:00",
+  "html_url": "downloads/LEIA-ME-1.8.7-alpha.md",
+  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.8.7-alpha.jar",
+    "size": 2673784,
+    "browser_download_url": "downloads/amethystguardian-1.8.7-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.8.6-alpha",
   "tag_name": "v1.8.6-alpha",
   "draft": false,
