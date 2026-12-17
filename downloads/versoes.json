@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.0-alpha",
+  "tag_name": "v1.9.0-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T22:54:39.460532+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.0-alpha.md",
+  "body": "### Alterado\n- **A Aranha de Cristal foi refeita do zero:**\n  - Patas com 3 articulações (coxa, fêmur e tíbia de cristal), que dobram ao andar.\n  - 8 olhos acesos, palpos e presas de cristal.\n  - Nas costas, um **saco de geodo aceso** cercado por uma coroa de cristais.\n  - Textura com o dobro de detalhe.\n- **8 animações:** parada, andando (patas alternadas como numa aranha de verdade), **correndo**, mordida (empina e crava as presas), **bote**, **invocar traças**, dano e morte.\n- **IA nova (ela era burra):**\n  - Persegue correndo e sobe paredes.\n  - A 3–7 blocos, agacha e dá um **bote** em você.\n  - Depois de morder, **recua de lado** por um instante antes de voltar, em vez de ficar grudada levando golpe.\n  - Vida 24 (era 20), armadura 3.\n### Adicionado\n- **Traça de Ametista:** bichinho de cristal pequeno e rápido (vida 6, dano 2).\n  - A Aranha de Cristal **invoca 2 ou 3** a cada ~15 s de luta, se houver menos de 4 por perto.\n  - As traças invocadas se desfazem em cristal depois de ~30 s e não dão XP, para a luta não virar fazenda.\n  - Tem ovo de geração na aba do mod e conta como artrópode (Ruína dos Artrópodes funciona).\n### Corrigido\n- Os LEIA-ME das versões 1.8.3 a 1.8.9 saíram sem notas; o histórico foi completado.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.0-alpha.jar",
+    "size": 2770780,
+    "browser_download_url": "downloads/amethystguardian-1.9.0-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.8.9-alpha",
   "tag_name": "v1.8.9-alpha",
   "draft": false,
