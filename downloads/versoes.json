@@ -6,7 +6,7 @@
   "prerelease": true,
   "published_at": "2026-12-17T22:38:17.501479+00:00",
   "html_url": "downloads/LEIA-ME-1.8.9-alpha.md",
-  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "body": "### Adicionado\n- **Ferramentas de ametista** descascam toras (machado), fazem caminho (pá) e aram a terra (enxada).\n- **Ovos de geração** das 4 criaturas do santuário na aba do mod.\n- Quadros de puxar do **Arco de Ametista** e da besta carregada (flecha e fogos).\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
   "assets": [
    {
     "name": "amethystguardian-1.8.9-alpha.jar",
@@ -22,7 +22,7 @@
   "prerelease": true,
   "published_at": "2026-12-17T21:46:01.108481+00:00",
   "html_url": "downloads/LEIA-ME-1.8.8-alpha.md",
-  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "body": "### Alterado\n- **As 4 armaduras** (Ametista, Prismática, Abissal e Regalia) foram remodeladas em 3D, no visual da arte conceitual, com textura detalhada.\n- **Efeitos visuais:** brilho pulsando nos cristais e partículas por peça (faíscas no elmo, brilho nos ombros e no peito, lascas nas botas ao andar).\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
   "assets": [
    {
     "name": "amethystguardian-1.8.8-alpha.jar",
@@ -38,7 +38,7 @@
   "prerelease": true,
   "published_at": "2026-12-17T21:17:43.534969+00:00",
   "html_url": "downloads/LEIA-ME-1.8.7-alpha.md",
-  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "body": "### Corrigido\n- Os andares do santuário não ficam mais vazios: as criaturas **voltam a nascer** dentro da estrutura depois de mortas (com um jogador por perto e fora do modo Pacífico).\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
   "assets": [
    {
     "name": "amethystguardian-1.8.7-alpha.jar",
@@ -54,7 +54,7 @@
   "prerelease": true,
   "published_at": "2026-12-17T20:36:26.824993+00:00",
   "html_url": "downloads/LEIA-ME-1.8.6-alpha.md",
-  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "body": "### Corrigido\n- Alguns santuários nasciam só com a entrada, sem salas nem chefe: as peças se encaixavam pela porta errada. Agora cada peça entra pela porta certa e o santuário sai inteiro, com os 3 andares e a arena.\n- Teste automático que gera santuários num mundo de verdade a cada versão.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
   "assets": [
    {
     "name": "amethystguardian-1.8.6-alpha.jar",
@@ -70,7 +70,7 @@
   "prerelease": true,
   "published_at": "2026-12-17T20:12:22.824076+00:00",
   "html_url": "downloads/LEIA-ME-1.8.5-alpha.md",
-  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "body": "### Adicionado\n- 6 blocos novos: ladrilhos, tijolos rachados, muro de tijolos, pilar polido, lâmpada de cristal e estante de ametista.\n### Alterado\n- Corredores e salas redecorados com pilastras, lâmpadas, rodapés e tetos trabalhados.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
   "assets": [
    {
     "name": "amethystguardian-1.8.5-alpha.jar",
@@ -86,7 +86,7 @@
   "prerelease": true,
   "published_at": "2026-12-17T19:53:24.822401+00:00",
   "html_url": "downloads/LEIA-ME-1.8.4-alpha.md",
-  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "body": "### Corrigido\n- A arena do Colosso e os andares de baixo voltaram: o caminho agora dobra com escadas em caracol para caber no limite de tamanho do jogo.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
   "assets": [
    {
     "name": "amethystguardian-1.8.4-alpha.jar",
@@ -102,7 +102,7 @@
   "prerelease": true,
   "published_at": "2026-12-17T19:40:59.054920+00:00",
   "html_url": "downloads/LEIA-ME-1.8.3-alpha.md",
-  "body": "Sem notas.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "body": "### Corrigido\n- O mundo não abria por causa do tamanho da estrutura (\"Horizontal structure size... 128\").\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
   "assets": [
    {
     "name": "amethystguardian-1.8.3-alpha.jar",
