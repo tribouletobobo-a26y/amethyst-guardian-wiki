@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.2-alpha",
+  "tag_name": "v1.9.2-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T23:17:33.525122+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.2-alpha.md",
+  "body": "### Corrigido\n- O Esqueleto de Ametista andava com as **duas pernas juntas**, como se pulasse. Agora dá passos alternados: o joelho dobra quando a perna vai para a frente, os braços balançam ao contrário das pernas e o corpo sobe e desce a cada passo.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.2-alpha.jar",
+    "size": 2792772,
+    "browser_download_url": "downloads/amethystguardian-1.9.2-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.1-alpha",
   "tag_name": "v1.9.1-alpha",
   "draft": false,
