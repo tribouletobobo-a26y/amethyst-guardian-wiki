@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.7.3-alpha",
+  "tag_name": "v1.7.3-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T16:43:24.992838+00:00",
+  "html_url": "downloads/LEIA-ME-1.7.3-alpha.md",
+  "body": "### Corrigido\n- **O jogo dava erro ao criar ou abrir um mundo** (\"Components not bound yet\"): o Escudo de Ametista copiava o bloqueio do escudo vanilla antes de ele existir. Agora o bloqueio está escrito no próprio mod, com os mesmos valores do escudo vanilla: 0,25 s para levantar, bloqueia 100% de frente e toma dano de durabilidade a partir de 3 de dano.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.7.3-alpha.jar",
+    "size": 2203062,
+    "browser_download_url": "downloads/amethystguardian-1.7.3-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.7.2-alpha",
   "tag_name": "v1.7.2-alpha",
   "draft": false,
