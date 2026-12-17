@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.7.4-alpha",
+  "tag_name": "v1.7.4-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T16:47:22.098642+00:00",
+  "html_url": "downloads/LEIA-ME-1.7.4-alpha.md",
+  "body": "### Corrigido\n- **A 1.7.3 fechava ao abrir o jogo** (\"Registries are not available in this context\"). O bloqueio do Escudo de Ametista agora é montado quando o mundo carrega os dados do jogo, sem depender do escudo vanilla. Se o formato do jogo mudar no futuro, o escudo usa uma versão mais simples do bloqueio em vez de travar.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.7.4-alpha.jar",
+    "size": 2203847,
+    "browser_download_url": "downloads/amethystguardian-1.7.4-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.7.3-alpha",
   "tag_name": "v1.7.3-alpha",
   "draft": false,
