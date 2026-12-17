@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.1-alpha",
+  "tag_name": "v1.9.1-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T23:09:39.203817+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.1-alpha.md",
+  "body": "### Alterado\n- **O Esqueleto de Ametista foi refeito:**\n  - Ossos detalhados: costelas uma a uma, vértebras, rádio e ulna, dedos e caveira com órbitas fundas.\n  - **Coração de cristal** aceso que pulsa, capa e tanga rasgadas que balançam, e **aljava** com flechas de cristal nas costas.\n  - **Arco de cristal de verdade:** a corda é puxada até o rosto e a flecha aparece na hora de atirar.\n  - Textura com o dobro de detalhe.\n- **8 animações:** parado, andando, tiro, **rajada** (pega 3 flechas da aljava), **coronhada**, **salto para trás**, dano e morte. Na morte a caveira rola e o coração se apaga.\n- **IA nova:**\n  - Mantém distância de 7 a 14 blocos.\n  - Anda de lado enquanto recarrega e recua se você se aproxima.\n  - **Mira na frente** de quem corre.\n  - A cada ~10 s solta uma **rajada de 3 flechas** em leque.\n  - Colado nele: **salta para trás** ou dá uma **coronhada** que empurra.\n  - Sem visão de você, contorna até achar. Quando apanha, chama os outros esqueletos.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.1-alpha.jar",
+    "size": 2792790,
+    "browser_download_url": "downloads/amethystguardian-1.9.1-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.0-alpha",
   "tag_name": "v1.9.0-alpha",
   "draft": false,
