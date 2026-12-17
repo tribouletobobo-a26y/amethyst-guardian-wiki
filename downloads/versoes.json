@@ -1,0 +1,18 @@
+[
+ {
+  "name": "oBobo_kk 1.7.1-alpha",
+  "tag_name": "v1.7.1-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-17T16:25:08.557351+00:00",
+  "html_url": "downloads/LEIA-ME-1.7.1-alpha.md",
+  "body": "### Corrigido\n- **O mod não compilava no Minecraft 26.3** (29 erros). Ajustado para as mudanças do jogo:\n  - Machado, pá e enxada de ametista agora usam as propriedades de ferramenta do 26.3 (as classes antigas foram removidas do jogo).\n  - Empurrões dos golpes do Colosso e da Ceifa de Cristal refeitos (o empurrão antigo do jogo mudou).\n  - Barra de vida do Colosso, invocação dos Espíritos e assento do Trono atualizados.\n  - A Foice entra direto na aba criativa do mod.\n  - Dano das flechas de ametista, acessório que cai quando o inventário está cheio e rotação da foice na mão do Colosso.\n- **O jogo fechava ao abrir** (\"Components not bound yet\"): o Escudo e o Totem de Ametista liam dados de itens vanilla cedo demais.\n### Alterado\n- **Ícones novos de todos os itens**, no padrão da imagem de referência (128×128).\n- Foice com ícone 2D no inventário; na mão continua o modelo 3D animado.\n### Limitações conhecidas\n- Machado, pá e enxada de ametista ainda não tiram casca de tronco, não fazem caminho e não aram a terra (no 26.3 isso virou um componente separado).\n- Montante Abissal, Gume Estelar, Livro de Ametista e Botas Régias ainda usam os ícones antigos.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.7.1-alpha.jar",
+    "size": 2201894,
+    "browser_download_url": "downloads/amethystguardian-1.7.1-alpha.jar"
+   }
+  ]
+ }
+]

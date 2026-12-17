@@ -325,15 +325,15 @@ const mb=b=>(b/1048576).toFixed(b>1048576?1:2).replace(".",",")+" MB";
 const day=d=>new Date(d).toLocaleDateString("pt-BR",{day:"2-digit",month:"short",year:"numeric"});
 const dl=$("dl");
 const vazio=`<div class="empty">Ainda não há versões publicadas. Assim que a primeira versão sair, ela aparece aqui. Veja também <a href="https://github.com/${REPO}/releases">Releases</a> e <a href="https://github.com/${REPO}/releases">Releases</a>.</div>`;
-fetch(`https://api.github.com/repos/${REPO}/releases?per_page=30`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(rs=>{
+fetch('downloads/versoes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(rs=>{
   rs=rs.filter(r=>!r.draft);
   if(!rs.length){dl.innerHTML=vazio;return}
   dl.innerHTML=rs.map((r,i)=>{
     const jars=(r.assets||[]).filter(a=>a.name.endsWith(".jar"));
-    const files=jars.length?jars.map(a=>`<a href="${esc(a.browser_download_url)}">Baixar ${esc(a.name)} <small>${mb(a.size)} · ${a.download_count} downloads</small></a>`).join(""):`<span class="meta">Sem .jar anexado nesta versão.</span>`;
+    const files=jars.length?jars.map(a=>`<a href="${esc(a.browser_download_url)}">Baixar ${esc(a.name)} <small>${mb(a.size)}</small></a>`).join(""):`<span class="meta">Sem .jar anexado nesta versão.</span>`;
     const tag=i===0?`<span class="tag">mais recente</span>`:(r.prerelease?`<span class="tag" style="background:var(--line)">alpha</span>`:"");
     return `<div class="rel"><div><h3>${esc(r.name||r.tag_name)}${tag}</h3><div class="meta">${esc(r.tag_name)} · ${day(r.published_at)}</div></div>
-<a href="${esc(r.html_url)}" class="meta">Ver no GitHub</a><div class="files">${files}</div>
+<a href="${esc(r.html_url)}" class="meta">O que mudou (LEIA-ME)</a><div class="files">${files}</div>
 ${r.body?`<details><summary>O que mudou</summary><pre>${esc(r.body)}</pre></details>`:""}</div>`}).join("");
 }).catch(()=>{dl.innerHTML=`<div class="empty">Não deu para carregar a lista agora. Veja as versões em <a href="https://github.com/${REPO}/releases">Releases</a>.</div>`});
 
