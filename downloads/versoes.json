@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.13-alpha",
+  "tag_name": "v1.9.13-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-18T08:43:34.831749+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.13-alpha.md",
+  "body": "### Correção: código no lugar do nome\n- 13 blocos de decoração apareciam como código no inventário (ex.: `item.amethystguardian.amethyst_bricks`): tijolos, escada, laje, muro, ladrilhos, tijolos rachados, ametista polida, entalhada, pilar polido, bloco de geodo, lanterna, lâmpada de cristal e estante. Agora mostram o nome do bloco.\n- O Guardião de Ametista e o Raio de Ametista também ganharam nome (aparecia o código nas mensagens de morte e no F3).\n- Nomes em português corrigidos: \"Peitoral de Ametista\", \"Calças Prismáticas\", \"Botas Abissais\", etc.\n- O build agora confere sozinho se algum item, bloco, criatura ou conquista ficou sem nome, em todos os idiomas.\n### Traduções\n- Nomes de itens, blocos, criaturas, teclas, conquistas, legendas de som e mensagens da bússola em **27 idiomas**: português (Brasil e Portugal), inglês, espanhol (Espanha e 6 da América Latina), francês (França e Canadá), alemão (Alemanha, Áustria e Suíça), italiano, holandês (Holanda e Bélgica), polonês, russo, ucraniano, turco, japonês, coreano e chinês (simplificado, tradicional e Hong Kong).\n- As telas do mod (menu do Guardião, configurações) e o Grimório continuam em português.\n### Mod Menu\n- Com o Mod Menu instalado, o mod aparece com ícone e o botão **Configurar** abre a central de configurações. Sem o Mod Menu, nada muda.\n### Minimapas (Xaero's Minimap, JourneyMap, VoxelMap)\n- Quando a **Bússola do Santuário** acha um santuário, ou quando você pede a posição do **Guardião**, vem no chat a linha de ponto (waypoint) que o seu minimapa transforma em botão **Adicionar**.\n- Só aparece para quem tem um desses mapas instalado. Dá para desligar em ESC → Amethyst Guardian → Interface → \"Pontos no minimapa\".\n- O Guardião e as criaturas já aparecem no radar desses mapas, como qualquer criatura.\n### EMI / JEI / REI\n- As receitas do mod usam o formato normal do Minecraft, então já aparecem nesses mods sem integração extra.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.13-alpha.jar",
+    "size": 2995500,
+    "browser_download_url": "downloads/amethystguardian-1.9.13-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.12-alpha",
   "tag_name": "v1.9.12-alpha",
   "draft": false,
