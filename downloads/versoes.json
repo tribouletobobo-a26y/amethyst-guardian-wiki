@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.16-alpha",
+  "tag_name": "v1.9.16-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-18T17:36:41.255501+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.16-alpha.md",
+  "body": "### Criaturas grandes demais para os corredores\n- O **Guardião de Geodo** ficava preso nas paredes: o modelo era mais largo e mais alto que a caixa de colisão. Agora o modelo está 22% menor (cerca de 2,1 blocos de altura) e a caixa tem 1,2 × 2,1.\n- A **Aranha de Cristal** (as pernas tinham 3,7 blocos de envergadura) ficou 25% menor, e a **Sentinela Fantasma**, 18% menor (caixa de 2,2 de altura). As três passam pelos corredores de 3 de largura e por baixo dos arcos.\n### Criaturas brigando entre si\n- Flechas, ondas, giros e projéteis de uma criatura acertavam outra, e a atingida revidava e chamava as outras. Agora as criaturas do santuário e o Colosso são **aliados**: não se ferem e nunca escolhem um aliado como alvo.\n- O teste automático confere que um golpe de uma criatura não fere as outras nem o Colosso.\n### Ataques de costas\n- Só a cabeça virava para o alvo; o corpo demorava a girar, e os golpes e tiros saíam de lado ou de costas. Agora, em combate, o corpo inteiro gira para encarar o alvo (até 25° por tick; o Guardião de Geodo, 14°).\n- O Guardião de Geodo para de seguir você depois que a martelada começa, então ainda dá para desviar.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.16-alpha.jar",
+    "size": 3382465,
+    "browser_download_url": "downloads/amethystguardian-1.9.16-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.15-alpha",
   "tag_name": "v1.9.15-alpha",
   "draft": false,
