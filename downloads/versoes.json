@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.17-alpha",
+  "tag_name": "v1.9.17-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-18T18:23:53.940723+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.17-alpha.md",
+  "body": "- Na mão esquerda (mão secundária), o escudo aparecia **virado ao contrário**: a frente roxa com o cristal ficava para você e a alça para fora, tanto segurando quanto bloqueando, em primeira e terceira pessoa.\n- Causa: os valores da mão esquerda já vinham espelhados, e o jogo espelha a mão esquerda de novo. Agora a mão esquerda usa os mesmos valores da direita, e o próprio jogo faz o espelho.\n- Novo `tools/escudo/previa.py` desenha o escudo em primeira pessoa, nas duas mãos, para conferir antes de compilar.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.17-alpha.jar",
+    "size": 3382453,
+    "browser_download_url": "downloads/amethystguardian-1.9.17-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.16-alpha",
   "tag_name": "v1.9.16-alpha",
   "draft": false,
