@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.15-alpha",
+  "tag_name": "v1.9.15-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-18T09:23:17.893824+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.15-alpha.md",
+  "body": "### Sons próprios das criaturas do santuário\n- As 5 criaturas deixaram de usar sons do esqueleto, aranha, traça-de-pedra, vex e golem de ferro do jogo. Agora têm **22 sons próprios**, feitos do zero com cristal, osso e pedra:\n  - **Esqueleto de Ametista:** ossos chacoalhando com tilintar de cristal, dano, morte e o disparo do arco.\n  - **Aranha de Cristal:** chiado de inseto com cristal, dano, morte, mordida e salto.\n  - **Traça de Ametista:** piados de vidro bem agudos, dano e morte.\n  - **Sentinela Fantasma:** murmúrio oco, dano, morte (se desfaz), teletransporte e conjuração.\n  - **Guardião de Geodo:** pedra rangendo, dano, desmoronar, **passos pesados** e a martelada.\n- Os sons ambientes têm 3 variações e os de dano 2, para não repetir sempre igual.\n- Todos têm legenda (Opções → Legendas) em todos os idiomas e respeitam o volume de \"Criaturas do santuário\" nas configurações.\n### Ícones redesenhados\n- **Montante Abissal**, **Gume Estelar**, **Botas Régias de Ametista** e **Livro de Ametista** ganharam ícones novos, com luz, sombra e contorno, no mesmo estilo dos outros itens.\n### Bônus do conjunto de Ametista\n- Antes era **Pressa I**, o mesmo efeito do Anel de Ametista: com os dois, um bônus anulava o outro.\n- Agora é **Espinhos de Cristal**: quem bater em você corpo a corpo leva **2 de dano**, é empurrado e solta cacos de cristal. Não reage a espinhos (nada de ping-pong entre duas armaduras).\n### Armadura 3D encantada\n- As peças **encantadas** agora mostram o brilho de encantamento no modelo 3D, como as armaduras do jogo.\n### Build\n- O build também confere se todo arquivo de som do sounds.json existe e se toda legenda tem tradução.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.15-alpha.jar",
+    "size": 3380269,
+    "browser_download_url": "downloads/amethystguardian-1.9.15-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.14-alpha",
   "tag_name": "v1.9.14-alpha",
   "draft": false,
