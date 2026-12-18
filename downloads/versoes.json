@@ -1,5 +1,21 @@
 [
  {
+  "name": "oBobo_kk 1.9.9-alpha",
+  "tag_name": "v1.9.9-alpha",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-18T05:34:24.401895+00:00",
+  "html_url": "downloads/LEIA-ME-1.9.9-alpha.md",
+  "body": "### Adicionado\n- **Bússola do Santuário:**\n  - Clique com o botão direito e ela acha o **Santuário do Geodo mais próximo** (até ~1600 blocos).\n  - A agulha passa a **apontar para ele** e a distância aparece na barra de ação.\n  - Tem aro de ouro, mostrador de ametista e agulha de cristal.\n  - Receita: bússola no meio, 4 Fragmentos de Ametista nos lados e 4 fragmentos de ametista nos cantos.\n  - Espera 3 s entre as buscas, porque a busca é pesada para o servidor. Só funciona no mundo normal.\n### Desempenho\n- **As criaturas do santuário \"dormem\"** quando não tem jogador a até 48 blocos e elas não estão perseguindo ninguém: a IA para até alguém chegar. Como quase todas ficam longe do jogador, o servidor faz bem menos trabalho.\n- **Menos criaturas fixas:** o caminho principal tem esqueleto só em metade dos trechos, a cripta tem 1 aranha em vez de 1 a 2, e os corredores têm metade da chance de ter esqueleto. As criaturas continuam voltando a nascer.\n### Corrigido\n- Os avisos de bloco \"DUMMY\" no teste automático vinham de um santuário de teste colocado em cima de um santuário natural. O teste agora escolhe lugares livres.\n- Tags de item sem tradução, que geravam aviso no registro.\n- A Traça de Ametista não soltava nada: a tabela de drops dela estava no formato antigo. Foi convertida para o formato do 26.3.\n\n---\n**Requisitos:** Minecraft 26.3 · Fabric Loader 0.20.1+ · Fabric API · GeckoLib 5.5.7+ · Java 25\n",
+  "assets": [
+   {
+    "name": "amethystguardian-1.9.9-alpha.jar",
+    "size": 2860581,
+    "browser_download_url": "downloads/amethystguardian-1.9.9-alpha.jar"
+   }
+  ]
+ },
+ {
   "name": "oBobo_kk 1.9.8-alpha",
   "tag_name": "v1.9.8-alpha",
   "draft": false,
